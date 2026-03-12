@@ -1,0 +1,27 @@
+{
+  "name": "CapOneButton",
+  "version": "1.0.0",
+  "description": "ESP32 电容触摸按键库，基于 OneButton，支持单击、双击、长按。",
+  "keywords": "esp32, capacitive, touch, button, onebutton",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "authors": [
+    {
+      "name": "CHIYoooo"
+    }
+  ],
+  "export": {
+    "include": "*.h",
+    "exclude": []
+  },
+  "frameworks": "arduino",
+  "platforms": "espressif32",
+  "dependencies": [
+    {
+      "name": "OneButton",
+      "version": "^2.0.4"
+    }
+  ]
+}

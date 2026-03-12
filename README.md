@@ -4,6 +4,9 @@
 
 **CapOneButton** 基于 [OneButton](https://github.com/mathertel/OneButton) 库，将 ESP32 的电容触摸引脚（Touch Sensor）封装为可识别单击、双击、长按的“单按键”对象。内部使用 `touchRead(pin)` 与可配置阈值判断触摸状态，并沿用 OneButton 的去抖、时间参数与回调接口。
 
+**仓库**：[https://gitee.com/chiyoooo/cap-one-button](https://gitee.com/chiyoooo/cap-one-button)  
+克隆：`git clone git@gitee.com:chiyoooo/cap-one-button.git`
+
 ## 特性
 
 - 继承 **OneButton**：支持 `attachClick`、`attachDoubleClick`、`attachLongPressStart`、`attachLongPressStop`、`attachDuringLongPress`
@@ -74,10 +77,10 @@ void loop() {
 
 ## 示例
 
-| 示例           | 说明                     |
-| -------------- | ------------------------ |
-| **simpleExample** | 单路电容触摸：单击、双击、长按回调演示 |
-| **thresholdCalibration** | 串口持续打印 touchRead 原始值与最小/最大值，手动观察后自选阈值 |
+| 示例                     | 说明                                                                                         |
+| ------------------------ | -------------------------------------------------------------------------------------------- |
+| **simpleExample**        | 单路电容触摸：单击、双击、长按回调演示                                                       |
+| **thresholdCalibration** | 串口持续打印 touchRead 原始值与最小/最大值，手动观察后自选阈值                               |
 | **autoThresholdMeasure** | 按提示「不触摸→触摸」各采集 10 次，自动给出建议阈值与 activeLow，并持续显示当前按下/释放状态 |
 
 编译并烧录「自动阈值测量」示例（PlatformIO）：`pio run -e autoThresholdMeasure -t upload`。
